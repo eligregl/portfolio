@@ -26,6 +26,14 @@
   margin-bottom: 1rem;
 }
 
+.post-subtitle {
+  font-family: var(--font-sans);
+  font-size: 1.25rem;
+  color: var(--color-text-light);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+}
+
 .post-date {
   font-family: var(--font-mono);
   font-size: 0.85rem;
